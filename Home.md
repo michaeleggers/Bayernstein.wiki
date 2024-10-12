@@ -16,6 +16,7 @@ For issues directly created in the repository, the project and its fields (e.g. 
 ### Implementation
 - To link a branch to an issue, create a (draft) **pull request** with a [keyword reference](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword) in the PR description (e.g. `closes #<issue_nr>` or `fixes #<issue_nr>`).  
 Apart from the reference, the PR description usually doesn't need any other text (the issue is explained in its own description).
+- The person implementing an issue should also add themselves as an assignee on the PR.
 - Discussions **about an issue** should take place on the issue itself.
 - Discussions/reviews **about the code** should take place on the PR accordingly.
 

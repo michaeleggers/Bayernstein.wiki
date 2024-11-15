@@ -1,9 +1,10 @@
-- Classnames are in Upper-case prepended with a 'C', like `CWorld`.
-- Interfaces are in Upper-case prepended with a 'I', like `IRenderer`.
-- Function/Method names are in Pascal style, like '`MyFunction`'.
-- Class member values are prepended with a 'm_', like '`m_Gravity`'.
+- Classnames are in Upper-case prepended with a `C`, like `CWorld`.
+- Interfaces are in Upper-case prepended with a `I`, like `IRenderer`.
+- Function/Method names are in Pascal style, like `MyFunction`.
+- Class member values are prepended with a `m_`, like `m_Gravity`.
+- Pointer variables are prepended with `p`, like `m_pPlayerEntity`.
 - Struct member values are in camelCase, like '`normalVector`'.
-- Getters/Setters are only needed if some logic has to be performed
+- Getters/Setters are only needed if some logic has to be performed.
 to get/set a value of an instance. 
 - if-blocks always use `{}`, like:
 ```c++
